@@ -2,7 +2,7 @@
 
 AI-powered equipment monitoring and predictive maintenance, using simulated data.
 
-![PlantPulse dashboard]open(dashboard.png)
+![PlantPulse dashboard](dashboard.png)
 
 ## What it does
 
