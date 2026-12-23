@@ -1,4 +1,3 @@
-# plantpulse 
 # PlantPulse
 
 AI-powered equipment monitoring and predictive maintenance, using simulated data.
