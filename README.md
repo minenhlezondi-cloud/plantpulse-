@@ -2,6 +2,8 @@
 
 AI-powered equipment monitoring and predictive maintenance, using simulated data.
 
+![PlantPulse dashboard]open(dashboard.png)
+
 ## What it does
 
 - Simulates sensor readings (vibration, temperature, speed) for five industrial machines.
